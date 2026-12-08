@@ -159,7 +159,7 @@ function Homepage({ data, en }) {
   </>
 }
 
-function Footer({ en, demo }) {
+function Footer({ en, demo, preview }) {
   return <footer className="site-footer" id="kontakt"><div className="frame">
     <div className="footer-top"><Mark footer/><ButtonLink href={maps} tone="light" target="_blank" rel="noreferrer">{en ? 'Get directions' : 'Navodila za pot'}</ButtonLink></div>
     <div className="footer-details">
@@ -168,7 +168,7 @@ function Footer({ en, demo }) {
       <div><p className="mono label">{en ? 'CALL US' : 'POKLIČI NAS'}</p><a href={tel}>{phone}</a></div>
       <div><p className="mono label">{en ? 'FOLLOW US' : 'SLEDI NAM'}</p><a href={instagram} target="_blank" rel="noreferrer">Instagram <ArrowUpRight size={15}/></a></div>
     </div>
-    <div className="footer-bottom mono"><small>© CITYBURGER • KOPER</small>{demo && <small>{en ? 'DEMO • Use fictional contact information' : 'DEMO • Uporabi izmišljene kontaktne podatke'}</small>}<a href="/admin">Control <ArrowUpRight size={14}/></a></div>
+    <div className="footer-bottom mono"><small>© CITYBURGER • KOPER</small>{demo && <small>{en ? 'DEMO • Use fictional contact information' : 'DEMO • Uporabi izmišljene kontaktne podatke'}</small>}{preview && <small>{en ? 'Website concept' : 'Predstavitvena različica'}</small>}<a href="/admin">Control <ArrowUpRight size={14}/></a></div>
   </div></footer>
 }
 
@@ -528,7 +528,7 @@ export function PublicSite({ path }) {
     <a className="skip" href="#main">{en ? 'Skip to content' : 'Preskoči na vsebino'}</a>
     <Header language={language} setLanguage={switchLanguage} cart={cart} openCart={() => setCartOpen(true)}/>
     <main id="main">{loadError && <div className="frame"><Feedback error={loadError}/></div>}{page}</main>
-    <Footer en={en} demo={data.demo}/>
+    <Footer en={en} demo={data.demo} preview={data.preview}/>
     {cartOpen && <CartDialog items={cart} language={language} setQuantity={setQuantity} close={() => setCartOpen(false)} ordering={data.ordering}/>}
   </div>
 }

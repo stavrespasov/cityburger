@@ -342,6 +342,8 @@ export function StaffSite({ path }) {
     if (result) { setSession({ ...session, user: null }); setData(null) }
   }
   if (!session) return <p className="staff-loading">Nalaganje …</p>
+  if (session.preview) return <main className="staff-unauthorized"><h1>Cityburger {mode}</h1>
+    <p>Operativni dostop še ni nastavljen.</p><a className="button primary" href="/">Nazaj na Cityburger</a></main>
   if (!user) return <><Feedback error={loadError}/><Login mode={mode} demo={session.demo} onLogin={staff => setSession({ ...session, user: staff })}/></>
   if (mode === 'Kitchen' && ['kitchen', 'owner'].includes(user.role)) return <main className="kitchen-shell">
     <StaffHead title="Kuhinja" date={date} setDate={setDate} user={user} demo={session.demo} kitchenMode logout={logout}/>

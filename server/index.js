@@ -7,23 +7,25 @@ import { seedState } from './domain.js'
 import { openStore } from './store.js'
 
 export async function makeApp(options = {}) {
-  const demo = options.demo ?? process.env.CITYBURGER_DEMO === '1'
+  const preview = options.preview === true
+  const demo = !preview && (options.demo ?? process.env.CITYBURGER_DEMO === '1')
   const dev = options.dev ?? process.argv.includes('--dev')
   const ownerPassword = options.ownerPassword ?? process.env.CITYBURGER_OWNER_PASSWORD
   const origin = options.origin ?? process.env.CITYBURGER_ORIGIN
   const databaseUrl = demo ? undefined : options.databaseUrl ?? process.env.CITYBURGER_DATABASE_URL
   const dataDir = options.dataDir ?? process.env.CITYBURGER_DATA_DIR
-  if (!demo && (!ownerPassword || ownerPassword.length < 12)) throw new Error('Set CITYBURGER_OWNER_PASSWORD to at least 12 characters.')
-  if (!demo && !origin?.startsWith('https://')) throw new Error('Set CITYBURGER_ORIGIN to the HTTPS public origin.')
-  if (!demo && !databaseUrl && !dataDir) throw new Error('Set CITYBURGER_DATABASE_URL or a durable CITYBURGER_DATA_DIR.')
+  if (!demo && !preview && (!ownerPassword || ownerPassword.length < 12)) throw new Error('Set CITYBURGER_OWNER_PASSWORD to at least 12 characters.')
+  if (!demo && !preview && !origin?.startsWith('https://')) throw new Error('Set CITYBURGER_ORIGIN to the HTTPS public origin.')
+  if (!demo && !preview && !databaseUrl && !dataDir) throw new Error('Set CITYBURGER_DATABASE_URL or a durable CITYBURGER_DATA_DIR.')
   const intake = {
     bookings: process.env.CITYBURGER_ALLOW_BOOKINGS === '1',
     ordering: process.env.CITYBURGER_ALLOW_ORDERING === '1',
     catering: process.env.CITYBURGER_ALLOW_CATERING === '1'
   }
-  const email = !demo && process.env.RESEND_API_KEY && process.env.CITYBURGER_EMAIL_FROM
+  const email = !demo && !preview && process.env.RESEND_API_KEY && process.env.CITYBURGER_EMAIL_FROM
     ? { key: process.env.RESEND_API_KEY, from: process.env.CITYBURGER_EMAIL_FROM } : null
-  const store = await openStore(seedState({ demo, ownerPassword }), { databaseUrl, dataDir, demo })
+  const seed = seedState({ demo, ownerPassword: preview ? undefined : ownerPassword })
+  const store = preview ? { read: () => seed } : await openStore(seed, { databaseUrl, dataDir, demo })
   const app = express()
   const server = createServer(app)
   app.disable('x-powered-by')
@@ -39,18 +41,18 @@ export async function makeApp(options = {}) {
     if (!demo) res.set('Strict-Transport-Security', 'max-age=31536000')
     next()
   })
-  app.use('/api', makeApi(store, { demo, origin, intake, email }))
+  app.use('/api', makeApi(store, { demo, origin, intake, email, preview }))
   let vite
-  if (dev) {
+  if (!options.apiOnly && dev) {
     const { createServer: createVite } = await import('vite')
     vite = await createVite({ server: { middlewareMode: true, hmr: { server } }, appType: 'spa' })
     app.use(vite.middlewares)
-  } else {
+  } else if (!options.apiOnly) {
     const root = resolve('dist')
     app.use(express.static(root))
     app.get(/^(?!.*\.).*$/, (_, res) => res.sendFile(resolve(root, 'index.html')))
   }
-  return { app, server, close: async () => { await vite?.close(); await store.close() }, store }
+  return { app, server, close: async () => { await vite?.close(); await store.close?.() }, store }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

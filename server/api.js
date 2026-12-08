@@ -146,13 +146,19 @@ export function makeApi(store, config) {
     const date = today()
     const { items, categories, allergens } = state.menu
     res.json({
-      demo: config.demo, today: date, daily: dailyMenu(state, date),
+      demo: config.demo, preview: config.preview === true, today: date, daily: dailyMenu(state, date),
       items: [...items].sort((a, b) => (a.order ?? 9999) - (b.order ?? 9999)).map(({ sourceImage, ...item }) => item),
       categories: [...categories].sort((a, b) => (a.order ?? 999) - (b.order ?? 999)),
       allergens, bookings: allowed(state, config, 'bookings'), ordering: allowed(state, config, 'ordering'),
       catering: allowed(state, config, 'catering'), delivery: !state.settings.deliveryPaused && state.settings.deliveryZones.length > 0
     })
   })
+
+  if (config.preview) {
+    api.get('/session', (_, res) => res.json({ user: null, demo: false, preview: true }))
+    api.use((_, res) => res.status(503).json({ error: 'Operativni dostop še ni nastavljen.' }))
+    return api
+  }
 
   api.get('/availability', async (req, res) => {
     const date = parse(z.iso.date(), req.query.date)

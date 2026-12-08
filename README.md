@@ -27,6 +27,12 @@ The production service begins with public requests disabled. The owner can work 
 
 No live card gateway is included. Cash and card are recorded as payment methods, and staff record settlement independently. The cancellation link is available to the guest on submission and in the emailed receipt when email is configured.
 
+## Vercel
+
+Import the repository with the Vite preset. The static build serves the website, and the Node function handles `/api`. A deployment without database credentials serves the public menu and telephone contact information in preview mode. Staff login and forms that create bookings or orders are unavailable in that mode.
+
+For an operational deployment, provide a dedicated PostgreSQL connection as `CITYBURGER_DATABASE_URL` (or `POSTGRES_URL`), a strong `CITYBURGER_OWNER_PASSWORD` and the canonical `CITYBURGER_ORIGIN`. Enable each public intake setting only after the restaurant's workflow has been configured.
+
 ## Project notes
 
 - [Discovery](docs/DISCOVERY.md)
