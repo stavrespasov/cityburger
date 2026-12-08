@@ -458,6 +458,11 @@ summary { cursor: pointer; }
   .floor-table { width: 60px; min-height: 58px; }
   .floor-table small { display: none; }
 }
+@media (max-width: 350px) {
+  .signature h2 { font-size: 3.35rem; }
+  .visit-strip h2 { font-size: 2.55rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
   .hero-burger { transform: none; }
