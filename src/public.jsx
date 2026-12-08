@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { FoodStudio, FoodStudioLink } from './food/FoodStudio.jsx'
 import {
   ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Clock3, MapPin, Menu,
   Minus, Phone, Plus, Search, ShoppingBag, X
@@ -63,7 +64,7 @@ function Hero({ en }) {
   const hero = useRef(null)
   useEffect(() => {
     const target = hero.current
-    const motion = matchMedia('(prefers-reduced-motion: reduce), (pointer: coarse)')
+    const motion = matchMedia('(prefers-reduced-motion: reduce)')
     if (!target || motion.matches) return
     let frame = 0
     const update = () => {
@@ -71,7 +72,8 @@ function Hero({ en }) {
       if (motion.matches) return
       const { top, height } = target.getBoundingClientRect()
       if (top > innerHeight || top + height <= 0) return
-      target.style.setProperty('--food-offset', Math.max(-55, Math.min(42, -top * .09)) + 'px')
+      const compact = innerWidth <= 650
+      target.style.setProperty('--food-offset', Math.max(-38, Math.min(compact ? 14 : 42, -top * (compact ? .035 : .09))) + 'px')
     }
     const onScroll = () => { if (!frame) frame = requestAnimationFrame(update) }
     addEventListener('scroll', onScroll, { passive: true })
@@ -90,6 +92,7 @@ function Hero({ en }) {
             <ButtonLink href={paths.menu[Number(en)]}>{en ? 'Explore the menu' : 'Poglej jedilni list'}</ButtonLink>
             <a className="hero-reserve" href={paths.reservation[Number(en)]}>{en ? 'Book a table' : 'Rezerviraj mizo'} <ArrowUpRight size={15}/></a>
           </div>
+          <FoodStudioLink en={en}/>
         </div>
         <div className="hero-food">
           <div className="hero-disc"/>
@@ -126,19 +129,34 @@ function Daily({ data, en, standalone = false }) {
 }
 
 function Homepage({ data, en }) {
-  return <>
+  const content = useRef(null)
+  useEffect(() => {
+    const targets = content.current?.querySelectorAll('[data-editorial-motion]')
+    if (!targets || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const reveal = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue
+        entry.target.classList.add('motion-arrived')
+        reveal.unobserve(entry.target)
+      }
+    }, { threshold: .12 })
+    targets.forEach(target => reveal.observe(target))
+    return () => reveal.disconnect()
+  }, [])
+  return <div ref={content}>
     <Hero en={en}/>
     <div className="service-band"><div className="frame"><span><MapPin size={16}/> Ankaranska cesta 7, Koper</span><span><Clock3 size={16}/> {en ? 'Open daily 10:00–22:00' : 'Vsak dan 10.00–22.00'}</span><a href={tel}><Phone size={15}/> {en ? 'Free delivery' : 'Brezplačna dostava'} · {phone}</a></div></div>
+    <FoodStudio en={en}/>
     <section className="signature" id="ponudba">
       <div className="frame signature-inner">
-        <div className="section-lead"><div><p className="mono label"><span className="red-dot"/> {en ? 'THE CITYBURGER MENU' : 'JEDILNI LIST'}</p><h2 className="display">{en ? <>KOPER<br/>CLASSICS.</> : <>KOPRSKE<br/>KLASIKE.</>}</h2></div>
+        <div className="section-lead" data-editorial-motion><div><p className="mono label"><span className="red-dot"/> {en ? 'THE CITYBURGER MENU' : 'JEDILNI LIST'}</p><h2 className="display">{en ? <>KOPER<br/>CLASSICS.</> : <>KOPRSKE<br/>KLASIKE.</>}</h2></div>
           <ButtonLink href={paths.menu[Number(en)]} tone="light">{en ? 'See the full menu' : 'Celoten jedilni list'}</ButtonLink></div>
         <div className="signature-grid">
-          <a className="signature-card signature-burger" href={paths.menu[Number(en)] + '?category=burgerji'}>
+          <a className="signature-card signature-burger" data-editorial-motion href={paths.menu[Number(en)] + '?category=burgerji'}>
             <div className="signature-image"><img src="/media/burger.webp" alt="" loading="lazy"/></div>
             <span className="display">{en ? 'BURGERS' : 'BURGERJI'}</span><ArrowUpRight/>
           </a>
-          <a className="signature-card signature-pizza" href={paths.menu[Number(en)] + '?category=pizze'}>
+          <a className="signature-card signature-pizza" data-editorial-motion href={paths.menu[Number(en)] + '?category=pizze'}>
             <div className="signature-image"><img src="/media/pizza.webp" alt="" loading="lazy"/></div>
             <span className="display">{en ? 'PIZZA' : 'PICE'}</span><ArrowUpRight/>
           </a>
@@ -152,11 +170,11 @@ function Homepage({ data, en }) {
       <article><p className="mono label">{en ? 'AT YOUR PLACE' : 'PRI TEBI'}</p><h2 className="display">{en ? 'WE DELIVER.' : 'MI PRIPELJEMO.'}</h2><p>{en ? 'Free delivery in Koper and nearby. Pay by cash or card.' : 'Brezplačna dostava po Kopru in okolici. Plačilo z gotovino ali kartico.'}</p><ButtonLink href={tel} tone="light">{phone}</ButtonLink></article>
     </div></section>
     <section className="catering-feature"><div className="frame catering-feature-inner">
-      <img src="/media/catering.webp" alt={en ? 'An outdoor table set for a catered meal' : 'Pogrnjena miza na prostem'} loading="lazy"/>
+      <img data-editorial-motion src="/media/catering.webp" alt={en ? 'An outdoor table set for a catered meal' : 'Pogrnjena miza na prostem'} loading="lazy"/>
       <div><p className="mono label"><span className="red-dot"/> CATERING</p><h2 className="display">{en ? <>MAKE IT<br/>AN OCCASION.</> : <>KO SE<br/>ZBEREMO.</>}</h2><p>{en ? 'Weddings, business events, picnics and parties.' : 'Poroke, poslovni dogodki, pikniki in zabave.'}</p><ButtonLink href={paths.catering[Number(en)]}>{en ? 'Explore catering' : 'Poglej catering'}</ButtonLink></div>
     </div></section>
     <section className="heritage"><div className="frame heritage-inner"><p className="mono label">{en ? 'KOPER, SLOVENIA' : 'KOPER, SLOVENIJA'}</p><h2 className="display">1988<span>.</span></h2><p>{en ? 'Cityburger has been part of Koper since 1988.' : 'Cityburger je del Kopra od leta 1988.'}</p></div></section>
-  </>
+  </div>
 }
 
 function Footer({ en, demo, preview }) {
