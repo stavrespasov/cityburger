@@ -10,7 +10,7 @@
     }
   },
   "rewrites": [
-    { "source": "/api/:route*", "destination": "/api/dispatch?__cityburgerRoute=:route*" },
+    { "source": "/api/:route(.*)", "destination": "/api/dispatch?__cityburgerRoute=:route" },
     { "source": "/((?!api/|assets/|media/|.*\\.).*)", "destination": "/index.html" }
   ],
   "headers": [
