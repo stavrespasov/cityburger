@@ -1,0 +1,4199 @@
+{
+  "categories": [
+    {
+      "id": "pizze",
+      "name": {
+        "sl": "Pice",
+        "en": "Pizzas"
+      }
+    },
+    {
+      "id": "burgerji",
+      "name": {
+        "sl": "Burgerji",
+        "en": "Burgers"
+      }
+    },
+    {
+      "id": "posebna-ponudba",
+      "name": {
+        "sl": "Posebna ponudba",
+        "en": "Specials"
+      }
+    },
+    {
+      "id": "testenine",
+      "name": {
+        "sl": "Testenine",
+        "en": "Pasta"
+      }
+    },
+    {
+      "id": "sendvici",
+      "name": {
+        "sl": "Sendviči",
+        "en": "Sandwiches"
+      }
+    },
+    {
+      "id": "solate",
+      "name": {
+        "sl": "Solate",
+        "en": "Salads"
+      }
+    },
+    {
+      "id": "priloge",
+      "name": {
+        "sl": "Priloge",
+        "en": "Sides"
+      }
+    },
+    {
+      "id": "sladice",
+      "name": {
+        "sl": "Sladice",
+        "en": "Desserts"
+      }
+    }
+  ],
+  "allergens": {
+    "10": {
+      "sl": "Gorčica",
+      "en": "Mustard"
+    },
+    "11": {
+      "sl": "Sezam",
+      "en": "Sesame"
+    },
+    "12": {
+      "sl": "Žveplo (vino SO2)",
+      "en": "Sulphur Dioxide (Wine SO₂)"
+    },
+    "13": {
+      "sl": "Mehkužci",
+      "en": "Molluscs"
+    },
+    "14": {
+      "sl": "14",
+      "en": "14"
+    },
+    "01": {
+      "sl": "Pšenična moka (gluten)",
+      "en": "Wheat Flour (Gluten)"
+    },
+    "02": {
+      "sl": "Raki",
+      "en": "Crustaceans"
+    },
+    "03": {
+      "sl": "Jajca",
+      "en": "Eggs"
+    },
+    "04": {
+      "sl": "Ribe",
+      "en": "Fish"
+    },
+    "05": {
+      "sl": "Arašidi",
+      "en": "Peanuts"
+    },
+    "06": {
+      "sl": "Soja",
+      "en": "Soy"
+    },
+    "07": {
+      "sl": "Mleko / sir (laktoza)",
+      "en": "Milk / Cheese (Lactose)"
+    },
+    "08": {
+      "sl": "Oreščki",
+      "en": "Tree Nuts"
+    },
+    "09": {
+      "sl": "Zelena",
+      "en": "Celery"
+    }
+  },
+  "items": [
+    {
+      "id": "cb-1110",
+      "category": "pizze",
+      "name": {
+        "sl": "Margerita",
+        "en": "Margherita"
+      },
+      "description": {
+        "sl": "pelati, sir, oliva",
+        "en": "tomato sauce, cheese, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 980,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 910,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/margerita.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1125",
+      "category": "pizze",
+      "name": {
+        "sl": "Šunka",
+        "en": "Ham"
+      },
+      "description": {
+        "sl": "pelati, sir, šunka, oliva",
+        "en": "tomato sauce, cheese, ham, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1040,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 940,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sunka.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1104",
+      "category": "pizze",
+      "name": {
+        "sl": "Istriana",
+        "en": "Istriana"
+      },
+      "description": {
+        "sl": "pelati, sir, gobe, jajca, pršut, oliva",
+        "en": "tomato sauce, cheese, mushrooms, eggs, prosciutto, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1240,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1140,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/istriana.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1094",
+      "category": "pizze",
+      "name": {
+        "sl": "4 Časi",
+        "en": "Four Seasons"
+      },
+      "description": {
+        "sl": "pelati, sir, šunka, gobe, oliva",
+        "en": "tomato sauce, cheese, ham, mushrooms, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1070,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 970,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/4-casi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1107",
+      "category": "pizze",
+      "name": {
+        "sl": "Kraška",
+        "en": "Kraška"
+      },
+      "description": {
+        "sl": "pelati, sir, pršut, špek, 3 olive",
+        "en": "tomato sauce, cheese, prosciutto, bacon, 3 olives"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1190,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1090,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/kraska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1102",
+      "category": "pizze",
+      "name": {
+        "sl": "Gobe",
+        "en": "Mushrooms"
+      },
+      "description": {
+        "sl": "pelati, sir, gobe, oliva",
+        "en": "tomato sauce, cheese, mushrooms, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1030,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 940,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/gobe.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1106",
+      "category": "pizze",
+      "name": {
+        "sl": "Kmečka",
+        "en": "Farmer’s"
+      },
+      "description": {
+        "sl": "pelati, sir, panceta, jajce, oliva",
+        "en": "tomato sauce, cheese, pancetta, egg, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1190,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1090,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/kmecka-pica-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1095",
+      "category": "pizze",
+      "name": {
+        "sl": "4 Siri",
+        "en": "Four Cheeses"
+      },
+      "description": {
+        "sl": "pelati, razni siri, oliva",
+        "en": "tomato sauce, mixed cheeses, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1100,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 990,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/4-siri.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1123",
+      "category": "pizze",
+      "name": {
+        "sl": "Primorska",
+        "en": "Primorska"
+      },
+      "description": {
+        "sl": "pelati, sir, pršut, svež paradižnik, oliva",
+        "en": "tomato sauce, cheese, prosciutto, fresh tomato, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1220,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1120,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/primorska-pica-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1119",
+      "category": "pizze",
+      "name": {
+        "sl": "Pizza City",
+        "en": "City"
+      },
+      "description": {
+        "sl": "pelati, sir, gobe, hamburška panceta, gorgonzola, oliva",
+        "en": "tomato sauce, cheese, mushrooms, bacon, gorgonzola, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1270,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1170,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/city.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1105",
+      "category": "pizze",
+      "name": {
+        "sl": "Jesenska",
+        "en": "Autumn"
+      },
+      "description": {
+        "sl": "pelati, sir, ham. panceta, jurčki, oliva",
+        "en": "tomato sauce, cheese, ham, pancetta, porcini mushrooms, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1390,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1280,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/jesenska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1121",
+      "category": "pizze",
+      "name": {
+        "sl": "Pizza z rukolo",
+        "en": "Arugula"
+      },
+      "description": {
+        "sl": "pelati, sir, špek, parmezan, rukola, oliva",
+        "en": "tomato sauce, cheese, bacon, parmesan, arugula, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1260,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1160,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/rukola.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1098",
+      "category": "pizze",
+      "name": {
+        "sl": "Capriciosa",
+        "en": "Capricciosa"
+      },
+      "description": {
+        "sl": "pelati, sir, šunka, gobe, artičoke, oliva",
+        "en": "tomato sauce, cheese, ham, mushrooms, artichokes, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1210,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1110,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/capricosa.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1122",
+      "category": "pizze",
+      "name": {
+        "sl": "Popaj",
+        "en": "Popeye"
+      },
+      "description": {
+        "sl": "pelati, sir, skuta, špinača, oliva",
+        "en": "tomato sauce, cheese, cottage cheese, spinach, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1220,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1120,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/popaj.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1113",
+      "category": "pizze",
+      "name": {
+        "sl": "Mešana",
+        "en": "Mixed"
+      },
+      "description": {
+        "sl": "pelati, sir, dodatki mešano, oliva",
+        "en": "tomato sauce, cheese, mixed toppings, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1390,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1280,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/mesana-1.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1126",
+      "category": "pizze",
+      "name": {
+        "sl": "Tartufi",
+        "en": "Truffles"
+      },
+      "description": {
+        "sl": "pelati, sir, kraška panceta, tartufi, oliva",
+        "en": "tomato sauce, cheese, Karst pancetta, truffles, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1420,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1320,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/tartufi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1097",
+      "category": "pizze",
+      "name": {
+        "sl": "Calzone",
+        "en": "Calzone"
+      },
+      "description": {
+        "sl": "pelati, sir, šunka, gobe, skuta, oliva",
+        "en": "tomato sauce, cheese, ham, mushrooms, ricotta, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1210,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1110,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/calzone.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1101",
+      "category": "pizze",
+      "name": {
+        "sl": "Gamberi",
+        "en": "Gamberi"
+      },
+      "description": {
+        "sl": "pelati, sir, gamberi, oliva",
+        "en": "tomato sauce, cheese, shrimp, olive"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1410,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1260,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/gamberi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1112",
+      "category": "pizze",
+      "name": {
+        "sl": "Melancani",
+        "en": "Eggplant"
+      },
+      "description": {
+        "sl": "pelati, sir, melancani, oliva",
+        "en": "tomato sauce, cheese, eggplant, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1110,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1010,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/melancani.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1129",
+      "category": "pizze",
+      "name": {
+        "sl": "Vienese",
+        "en": "Viennese"
+      },
+      "description": {
+        "sl": "pelati, sir, hrenovka, oliva",
+        "en": "tomato sauce, cheese, hot dog sausage, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1140,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1060,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/vianese.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1099",
+      "category": "pizze",
+      "name": {
+        "sl": "Diavola",
+        "en": "Diavola"
+      },
+      "description": {
+        "sl": "pelati, sir, pikantna salama, oliva",
+        "en": "tomato sauce, cheese, spicy salami, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1160,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1060,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/diavola.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1109",
+      "category": "pizze",
+      "name": {
+        "sl": "Lovska",
+        "en": "Hunter’s"
+      },
+      "description": {
+        "sl": "pelati, sir, kraška panceta, pikantna salama, origano, oliva",
+        "en": "tomato sauce, cheese, Karst pancetta, spicy salami, oregano, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1290,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1150,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/lovska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1128",
+      "category": "pizze",
+      "name": {
+        "sl": "Vegetariana",
+        "en": "Vegetariana"
+      },
+      "description": {
+        "sl": "pelati, sir, koruza, melancani, paradižnik, paprika, olive",
+        "en": "tomato sauce, cheese, corn, eggplant, tomato, bell pepper, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1180,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1080,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/vegetariana.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1111",
+      "category": "pizze",
+      "name": {
+        "sl": "Marinara",
+        "en": "Marinara"
+      },
+      "description": {
+        "sl": "pelati, sir, fileti inčunov, čebula, kapre, oliva",
+        "en": "tomato sauce, cheese, anchovy fillets, onions, capers, olives"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1220,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1110,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/marinara.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1124",
+      "category": "pizze",
+      "name": {
+        "sl": "Slane ribe",
+        "en": "Salted Fish"
+      },
+      "description": {
+        "sl": "pelati, sir, fileti inčunov, šunka, oliva",
+        "en": "tomato sauce, cheese, anchovy fillets, ham, olive"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1210,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1110,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/slane-ribe.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1127",
+      "category": "pizze",
+      "name": {
+        "sl": "Tuna",
+        "en": "Tuna"
+      },
+      "description": {
+        "sl": "pelati, sir, tuna, oliva",
+        "en": "tomato sauce, cheese, tuna, olive"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1190,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1090,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/tuna.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1096",
+      "category": "pizze",
+      "name": {
+        "sl": "Bolonjska",
+        "en": "Bolognese"
+      },
+      "description": {
+        "sl": "pelati, sir, ragu, oliva",
+        "en": "tomato sauce, cheese, ragu, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1190,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1090,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/bolonjska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1108",
+      "category": "pizze",
+      "name": {
+        "sl": "Losos",
+        "en": "Salmon"
+      },
+      "description": {
+        "sl": "pelati, sir, losos, sladka smetana, oliva",
+        "en": "tomato sauce, cheese, salmon, heavy cream, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1350,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1250,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/losos.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1115",
+      "category": "pizze",
+      "name": {
+        "sl": "Morski sadeži",
+        "en": "Seafood"
+      },
+      "description": {
+        "sl": "pelati, sir, morski sadeži, oliva",
+        "en": "tomato sauce, cheese, seafood, olive"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "07",
+        "14"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1280,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1170,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/morski-sadezi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1100",
+      "category": "pizze",
+      "name": {
+        "sl": "Fantasia",
+        "en": "Fantasia"
+      },
+      "description": {
+        "sl": "pelati, sir, zapečen pršut, suha salama, oliva",
+        "en": "tomato sauce, cheese, baked prosciutto, dry salami, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1290,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1190,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/fantazia.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1114",
+      "category": "pizze",
+      "name": {
+        "sl": "Mexicana",
+        "en": "Mexicana"
+      },
+      "description": {
+        "sl": "pelati, sir, šunka, pik. salama, feferoni, gobe",
+        "en": "tomato sauce, cheese, ham, spicy salami, chili peppers, mushrooms"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1280,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1170,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/mexicana.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1103",
+      "category": "pizze",
+      "name": {
+        "sl": "Gozdarska",
+        "en": "Forester’s"
+      },
+      "description": {
+        "sl": "pelati, sir, panceta, sveži šampinjoni, oliva",
+        "en": "tomato sauce, cheese, pancetta, fresh mushrooms, olive"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1280,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1160,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/gozdarska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1120",
+      "category": "pizze",
+      "name": {
+        "sl": "Pizza Nutella",
+        "en": "Nutella"
+      },
+      "description": {
+        "sl": "nutella",
+        "en": "Nutella"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 960,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 880,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/nutella.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1118",
+      "category": "pizze",
+      "name": {
+        "sl": "Pizza amerikana",
+        "en": "American"
+      },
+      "description": {
+        "sl": "pelati, sir, pomfri",
+        "en": "tomato sauce, cheese, french fries"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1190,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1110,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/amerikana.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1116",
+      "category": "pizze",
+      "name": {
+        "sl": "Pica “Špica”",
+        "en": "Špica"
+      },
+      "description": {
+        "sl": "krema rumenega paradižnika, sir, sveža mortadela, mozzarelice, česnjev fond, pistacija",
+        "en": "yellow tomato cream, cheese, fresh mortadella, mozzarella, garlic fond, pistachio"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1610,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1510,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/spica.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1117",
+      "category": "pizze",
+      "name": {
+        "sl": "Pica Mortadela",
+        "en": "Mortadella"
+      },
+      "description": {
+        "sl": "krema muškatne buče, sir, zapečena mortadela, češnjev paradižnik, pistacija",
+        "en": "butternut squash cream, cheese, roasted mortadella, cherry tomatoes, pistachios"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1590,
+          "name": {
+            "sl": "Velika",
+            "en": "Large"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1470,
+          "name": {
+            "sl": "Majhna",
+            "en": "Small"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/mortadela.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1078",
+      "category": "burgerji",
+      "name": {
+        "sl": "Hamburger",
+        "en": "Hamburger"
+      },
+      "description": {
+        "sl": "meso, namaz, solata, kumarice, paradižnik, čebula",
+        "en": "meat, spread, lettuce, pickles, tomato, onion"
+      },
+      "allergens": [
+        "01",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 890,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/hamburger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1079",
+      "category": "burgerji",
+      "name": {
+        "sl": "Cheesburger",
+        "en": "Cheeseburger"
+      },
+      "description": {
+        "sl": "meso, namaz, sir, solata, kumarice, paradižnik",
+        "en": "meat, spread, cheese, lettuce, pickles, tomato"
+      },
+      "allergens": [
+        "01",
+        "07",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 930,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/cheese-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1080",
+      "category": "burgerji",
+      "name": {
+        "sl": "Baconburger",
+        "en": "Bacon Burger"
+      },
+      "description": {
+        "sl": "meso, namaz, panceta, solata, kumarice, paradižnik, čebula",
+        "en": "meat, spread, pancetta, lettuce, pickles, tomato, onion"
+      },
+      "allergens": [
+        "01",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1030,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/bacon-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1083",
+      "category": "burgerji",
+      "name": {
+        "sl": "Bigburger",
+        "en": "Big Burger"
+      },
+      "description": {
+        "sl": "2 x meso, namaz, solata, kumarice, paradižnik, čebula",
+        "en": "2x meat, spread, lettuce, pickles, tomato, onion"
+      },
+      "allergens": [
+        "01",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1160,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/big-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1082",
+      "category": "burgerji",
+      "name": {
+        "sl": "Cityburger",
+        "en": "City Burger"
+      },
+      "description": {
+        "sl": "2 x meso, dvojni kruh, namaz, solata, kumarice, paradižnik, čebula",
+        "en": "2x meat, double bread, spread, lettuce, pickles, tomato, onion"
+      },
+      "allergens": [
+        "01",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1190,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/city-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1084",
+      "category": "burgerji",
+      "name": {
+        "sl": "Chickenburger",
+        "en": "Chicken Burger"
+      },
+      "description": {
+        "sl": "piščančje ocvrto meso, namaz, solata, kumarice, paradižnik",
+        "en": "fried chicken, spread, lettuce, pickles, tomato"
+      },
+      "allergens": [
+        "01",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 850,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/chicken-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1081",
+      "category": "burgerji",
+      "name": {
+        "sl": "Fishburger",
+        "en": "Fish Burger"
+      },
+      "description": {
+        "sl": "ribje meso, majoneza, solata, kumarice, paradižnik",
+        "en": "fish, mayonnaise, lettuce, pickles, tomato"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 850,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/fish-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1085",
+      "category": "burgerji",
+      "name": {
+        "sl": "Vegeburger",
+        "en": "Veggie Burger"
+      },
+      "description": {
+        "sl": "razna zelenjava, namaz, sir",
+        "en": "mixed vegetables, spread, cheese"
+      },
+      "allergens": [
+        "01",
+        "07",
+        "11"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 840,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/vege-burger.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1050",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Kalamari ocvrti s prilogo",
+        "en": "Fried Calamari with Side Dish"
+      },
+      "description": {
+        "sl": "250g kalamarov",
+        "en": "250g calamari"
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1590,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/kalamari-ocvrti.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1051",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Osličev file s krompirjevo solato",
+        "en": "Hake Fillet with Potato Salad"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "03",
+        "04"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1150,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/oslicev-file-s-krompirjevo-solato.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1060",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Puranov zrezek v jurčkovi omaki s kruhovimi cmoki",
+        "en": "Turkey Steak in Porcini Sauce with Bread Dumplings"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1510,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/puranov-zrezek-v-jurckovi-omaki-z-kruhovimi-cmoki.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1059",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Puranov ali piščančji zrezek v sirovi omaki s prilogo",
+        "en": "Turkey or Chicken Steak in Cheese Sauce with Side Dish"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1440,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/puran-v-sirovi-omaki.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1056",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Dunajski zrezek",
+        "en": "Viennese Schnitzel"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1050,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/dunajski-zrezek.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1057",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Pohan piščančji file s pomfrijem",
+        "en": "Fried Chicken Fillet with French Fries"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1390,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/pohan-piscancji-file-s-pomfrijem.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1058",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Karadjordjev zrezek s prilogo",
+        "en": "Karađorđe Steak with Side Dish"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1750,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/karadjordjev-zrezek-s-prilogo.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1054",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "City zrezek s prilogo",
+        "en": "City Steak with Side Dish"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1590,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/city-zrezek-s-prilogo-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1061",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Kaneloni s šunko, sirom in francosko solato",
+        "en": "Cannelloni with Ham, Cheese and Russian Salad"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1110,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/kaneloni-s-francosko-solato.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1062",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Ocvrti sir s pomfrijem",
+        "en": "Fried Cheese with French Fries"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1060,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/ocvrt-sir-s-pomfrijem-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1066",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Piščančji fingersi",
+        "en": "Chicken Fingers"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1430,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/piscancji-fingersi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1065",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Svinjska ribica v testu in omaki",
+        "en": "Pork Tenderloin in Batter and Sauce"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1560,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/svinjska-ribica-v-testu-in-jurckovi-omaki.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1134",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Čevapčiči v testu s kajmakom",
+        "en": "Cevapcici in Pastry with Kajmak"
+      },
+      "description": {
+        "sl": "majhna porcija",
+        "en": "Small portion"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1350,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/cevapi-v-testu.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1063",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Čevapčiči v testu s kajmakom",
+        "en": "Cevapcici in Pastry with Kajmak"
+      },
+      "description": {
+        "sl": "velika porcija",
+        "en": "Large portion"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1510,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/cevapi-v-testu.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1064",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Čevapčiči 10 kosov",
+        "en": "Cevapcici (10 pieces)"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1150,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/cevapi-10kom.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1055",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Mešano meso na žaru",
+        "en": "Mixed Grilled Meat"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1320,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/mesano-meso-na-zaru.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1053",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Puran na žaru s pomfrijem",
+        "en": "Grilled Turkey with French Fries"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1410,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/puran-na-zaru-s-pomfrijem.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1052",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Puran na žaru z rižem",
+        "en": "Grilled Turkey with Rice"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1410,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/puran-na-zaru-z-rizem.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1067",
+      "category": "posebna-ponudba",
+      "name": {
+        "sl": "Goveja juha ali dnevna juha",
+        "en": "Beef Soup or Soup of the Day"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 480,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/goveja-juha.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1068",
+      "category": "testenine",
+      "name": {
+        "sl": "Bolognese",
+        "en": "Bolognese"
+      },
+      "description": {
+        "sl": "(ali pikantna omaka, ali paradiznikova omaka z baziliko)",
+        "en": "(either spicy sauce or tomato sauce with basil)"
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1090,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1090,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1150,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1170,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1170,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/spageti-bolognese.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1069",
+      "category": "testenine",
+      "name": {
+        "sl": "Carbonara",
+        "en": "Carbonara"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1110,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1110,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1170,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1170,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1170,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/tortelini-carbonara.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1070",
+      "category": "testenine",
+      "name": {
+        "sl": "S tartufi ali šparglji",
+        "en": "With Truffles or Asparagus"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1380,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1380,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1390,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1450,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1450,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/fuzi-s-tartufi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1071",
+      "category": "testenine",
+      "name": {
+        "sl": "Gorgonzola",
+        "en": "Gorgonzola"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1140,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1140,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1170,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1180,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1180,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/fuzi-gorgonzola-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1072",
+      "category": "testenine",
+      "name": {
+        "sl": "4 siri",
+        "en": "Four Cheeses"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1100,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1100,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1190,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1220,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1220,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/njoki-4-siri.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1073",
+      "category": "testenine",
+      "name": {
+        "sl": "Tuna",
+        "en": "Tuna"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1160,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1160,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1220,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1250,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1250,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/tortelini-s-tuno-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1074",
+      "category": "testenine",
+      "name": {
+        "sl": "Morski sadeži",
+        "en": "Seafood"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1210,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1210,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1260,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1310,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1310,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/riz-z-morskimi-sadezi.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1075",
+      "category": "testenine",
+      "name": {
+        "sl": "Z jurčki",
+        "en": "With Porcini Mushrooms"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1390,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1390,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1370,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1420,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1420,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/rezanci-z-jurcki-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1076",
+      "category": "testenine",
+      "name": {
+        "sl": "Riž s škampi",
+        "en": "Rice with Scampi"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1450,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1450,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1450,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1450,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1450,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/riz-s-skampi-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1077",
+      "category": "testenine",
+      "name": {
+        "sl": "Rezanci z zelenjavo",
+        "en": "Noodles with Vegetables"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "07",
+        "09"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "cents": 1150,
+          "name": {
+            "sl": "Špageti",
+            "en": "Spaghetti"
+          }
+        },
+        {
+          "id": "v2",
+          "cents": 1150,
+          "name": {
+            "sl": "Riž",
+            "en": "Rice"
+          }
+        },
+        {
+          "id": "v3",
+          "cents": 1150,
+          "name": {
+            "sl": "Njoki",
+            "en": "Gnocchi"
+          }
+        },
+        {
+          "id": "v4",
+          "cents": 1150,
+          "name": {
+            "sl": "Tortelini",
+            "en": "Tortellini"
+          }
+        },
+        {
+          "id": "v5",
+          "cents": 1150,
+          "name": {
+            "sl": "Rezanci",
+            "en": "Pasta"
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/rezanci-z-zelenjavo.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1086",
+      "category": "sendvici",
+      "name": {
+        "sl": "Šunka",
+        "en": "Ham"
+      },
+      "description": {
+        "sl": "šunka, sir, namaz",
+        "en": "ham, cheese, spread"
+      },
+      "allergens": [
+        "01",
+        "04",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 640,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-sunka.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1087",
+      "category": "sendvici",
+      "name": {
+        "sl": "Tuna",
+        "en": "Tuna"
+      },
+      "description": {
+        "sl": "tuna, sir, namaz",
+        "en": "tuna, cheese, spread"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 660,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-tuna.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1092",
+      "category": "sendvici",
+      "name": {
+        "sl": "Z dunajskim",
+        "en": "With Viennese Cutlet"
+      },
+      "description": {
+        "sl": "dunajski zrezek, namaz",
+        "en": "Viennese schnitzel, spread"
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 680,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-dunajski.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1088",
+      "category": "sendvici",
+      "name": {
+        "sl": "Pršut",
+        "en": "Prosciutto"
+      },
+      "description": {
+        "sl": "pršut, sir, namaz",
+        "en": "prosciutto, cheese, spread"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 700,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-prsut.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1093",
+      "category": "sendvici",
+      "name": {
+        "sl": "Ocvrti sir",
+        "en": "Fried Cheese"
+      },
+      "description": {
+        "sl": "sir, namaz",
+        "en": "cheese, spread"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 660,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-ocvrti-sir.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1089",
+      "category": "sendvici",
+      "name": {
+        "sl": "Panceta",
+        "en": "Pancetta"
+      },
+      "description": {
+        "sl": "panceta, sir, namaz",
+        "en": "pancetta, cheese, spread"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 710,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-panceta.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1090",
+      "category": "sendvici",
+      "name": {
+        "sl": "City",
+        "en": "City"
+      },
+      "description": {
+        "sl": "pršut, sir, namaz, razna zelenjava",
+        "en": "prosciutto, cheese, spread, mixed vegetables"
+      },
+      "allergens": [
+        "01",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 750,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sendvic-city.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1030",
+      "category": "solate",
+      "name": {
+        "sl": "Krompirjeva solata",
+        "en": "Potato Salad"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 450,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/krompirjeva.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1029",
+      "category": "solate",
+      "name": {
+        "sl": "Francoska solata",
+        "en": "Russian Salad"
+      },
+      "description": {
+        "sl": "200 g",
+        "en": "200 g"
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 490,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/francoska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1028",
+      "category": "solate",
+      "name": {
+        "sl": "Mešana solata",
+        "en": "Mixed Salad"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 520,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/mesana.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1032",
+      "category": "solate",
+      "name": {
+        "sl": "Šopska",
+        "en": "Šopska Salad"
+      },
+      "description": {
+        "sl": "paradižnik, kumare, paprika, čebula, feta sir",
+        "en": "tomato, cucumber, bell pepper, onion, feta cheese"
+      },
+      "allergens": [
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 890,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/sopska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1033",
+      "category": "solate",
+      "name": {
+        "sl": "Grška",
+        "en": "Greek Salad"
+      },
+      "description": {
+        "sl": "paradižnik, kumare, paprika, čebula, feta sir, origano, črne olive",
+        "en": "tomato, cucumber, bell pepper, onion, feta cheese, oregano, black olives"
+      },
+      "allergens": [
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 890,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/grska.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1031",
+      "category": "solate",
+      "name": {
+        "sl": "Triestina",
+        "en": "Triestina Salad"
+      },
+      "description": {
+        "sl": "zelena sotata, češnjev paradižnik, mozarella, kocke šunke",
+        "en": "lettuce, cherry tomatoes, mozzarella, ham cubes"
+      },
+      "allergens": [
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 940,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/triestina.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1034",
+      "category": "solate",
+      "name": {
+        "sl": "Solata s piščancem",
+        "en": "Chicken Salad"
+      },
+      "description": {
+        "sl": "zelena solata, češnjev paradižnik, koruza, nariban korenček, riban sir, piščančji file, preliv",
+        "en": "lettuce, cherry tomatoes, corn, grated carrot, grated cheese, chicken fillet, dressing"
+      },
+      "allergens": [
+        "07",
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 950,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/piscancja.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1035",
+      "category": "solate",
+      "name": {
+        "sl": "Poletna solata",
+        "en": "Summer Salad"
+      },
+      "description": {
+        "sl": "kumare, zelena solata, paradižnik, čebula, paprika, jajce, češnjev paradižnik",
+        "en": "cucumber, lettuce, tomato, onion, bell pepper, egg, cherry tomatoes"
+      },
+      "allergens": [
+        "03"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 950,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/poletna.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1036",
+      "category": "solate",
+      "name": {
+        "sl": "Tunina",
+        "en": "Tuna Salad"
+      },
+      "description": {
+        "sl": "zelena solata, tuna, koruza, paprika, čebula, črne olive",
+        "en": "lettuce, tuna, corn, bell pepper, onion, black olives"
+      },
+      "allergens": [
+        "04"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 950,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/tunina.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1037",
+      "category": "solate",
+      "name": {
+        "sl": "Solata Cezar",
+        "en": "Caesar Salad"
+      },
+      "description": {
+        "sl": "zelena solata, pohan piščanec, slanina, kruh, parmezan, preliv",
+        "en": "lettuce, breaded chicken, bacon, bread, parmesan, dressing"
+      },
+      "allergens": [
+        "03",
+        "07",
+        "10"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 1060,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/cezar.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1042",
+      "category": "priloge",
+      "name": {
+        "sl": "Pomfri",
+        "en": "French Fries"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 490,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/pomfri.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1045",
+      "category": "priloge",
+      "name": {
+        "sl": "Blitva",
+        "en": "Swiss Chard"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 450,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/blitva.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1043",
+      "category": "priloge",
+      "name": {
+        "sl": "Kruhovi cmoki",
+        "en": "Bread Dumplings"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 390,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/kruhovi-cmoki.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1046",
+      "category": "priloge",
+      "name": {
+        "sl": "Zelenjava na žaru",
+        "en": "Grilled Vegetables"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 530,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/zelenjava-na-zaru.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1044",
+      "category": "priloge",
+      "name": {
+        "sl": "Riž",
+        "en": "Rice"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 370,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/riz.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1048",
+      "category": "priloge",
+      "name": {
+        "sl": "Sirova omaka",
+        "en": "Cheese Sauce"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 350,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": null,
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1047",
+      "category": "priloge",
+      "name": {
+        "sl": "Omaka z jurčki",
+        "en": "Porcini Sauce"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 400,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": null,
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1049",
+      "category": "priloge",
+      "name": {
+        "sl": "Pribor",
+        "en": "Cutlery"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 30,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": null,
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1039",
+      "category": "sladice",
+      "name": {
+        "sl": "Palačinke z marmelado",
+        "en": "Pancakes with Jam"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "03"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 490,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/palacinke-marmelada-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1038",
+      "category": "sladice",
+      "name": {
+        "sl": "Palačinke s čokolado",
+        "en": "Pancakes with Chocolate"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "03"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 490,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/01/palacinke-nutela-new.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1040",
+      "category": "sladice",
+      "name": {
+        "sl": "Palačinke z orehi",
+        "en": "Pancakes with Walnuts"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "03",
+        "08"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 590,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": null,
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1240",
+      "category": "sladice",
+      "name": {
+        "sl": "Palačinke pistacija",
+        "en": "Pistachio Pancakes"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "03",
+        "08"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 590,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/12/palacinke-pistacija.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    },
+    {
+      "id": "cb-1242",
+      "category": "sladice",
+      "name": {
+        "sl": "Tiramisu",
+        "en": "Tiramisu"
+      },
+      "description": {
+        "sl": "",
+        "en": ""
+      },
+      "allergens": [
+        "01",
+        "03",
+        "07"
+      ],
+      "variants": [
+        {
+          "id": "regular",
+          "cents": 590,
+          "name": {
+            "sl": "",
+            "en": ""
+          }
+        }
+      ],
+      "sourceImage": "https://cityburger.si/wp-content/uploads/2025/12/tiramisu.png",
+      "image": "",
+      "available": true,
+      "featured": false,
+      "pickup": true,
+      "delivery": true,
+      "preorder": false,
+      "modifiers": []
+    }
+  ]
+}
