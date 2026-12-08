@@ -402,6 +402,7 @@ summary { cursor: pointer; }
 @media (max-width: 620px) {
   :root { --gutter: 17px; }
   .header-inner { gap: 4px; min-height: 59px; }
+  .header-inner .wordmark { font-size: clamp(1rem, calc(10vw - 15px), 1.7rem); }
   .header-actions { gap: 1px; }
   .header-call { padding: 7px 8px; gap: 4px; min-height: 35px; font-size: .74rem; }
   .header-call svg { width: 13px; }
