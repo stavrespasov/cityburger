@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { FoodStudio, FoodStudioLink } from './food/FoodStudio.jsx'
+import { HeroBurger, useHeroScroll } from './hero-motion.jsx'
 import {
   ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Clock3, MapPin, Menu,
   Minus, Phone, Plus, Search, ShoppingBag, X
@@ -62,46 +62,30 @@ function Header({ language, setLanguage, cart, openCart }) {
 
 function Hero({ en }) {
   const hero = useRef(null)
-  useEffect(() => {
-    const target = hero.current
-    const motion = matchMedia('(prefers-reduced-motion: reduce)')
-    if (!target || motion.matches) return
-    let frame = 0
-    const update = () => {
-      frame = 0
-      if (motion.matches) return
-      const { top, height } = target.getBoundingClientRect()
-      if (top > innerHeight || top + height <= 0) return
-      const compact = innerWidth <= 650
-      target.style.setProperty('--food-offset', Math.max(-38, Math.min(compact ? 14 : 42, -top * (compact ? .035 : .09))) + 'px')
-    }
-    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update) }
-    addEventListener('scroll', onScroll, { passive: true })
-    return () => { removeEventListener('scroll', onScroll); cancelAnimationFrame(frame) }
-  }, [])
+  const plate = useRef(null)
+  const scroll = useHeroScroll(hero, plate)
 
-  return <section className="hero" ref={hero} aria-labelledby="hero-title">
-    <div className="hero-inner frame">
-      <div className="hero-overline mono"><span><span className="red-dot"/> KOPER, SLOVENIJA</span><span>{en ? 'EST. 1988' : 'OD LETA 1988'}</span></div>
-      <h1 className="hero-title display" id="hero-title">CITYBURGER<sup>®</sup></h1>
-      <div className="hero-stage">
-        <div className="hero-copy">
-          <div className="hero-campaign display">{en ? <>HUNGER<br/> DOESN’T WAIT.</> : <>LAKOTA<br/> NE ČAKA.</>}</div>
-          <p>{en ? 'Burgers, pizza and lunch in Koper.' : 'Burgerji, pice in malice v Kopru.'}</p>
-          <div className="hero-buttons">
-            <ButtonLink href={paths.menu[Number(en)]}>{en ? 'Explore the menu' : 'Poglej jedilni list'}</ButtonLink>
-            <a className="hero-reserve" href={paths.reservation[Number(en)]}>{en ? 'Book a table' : 'Rezerviraj mizo'} <ArrowUpRight size={15}/></a>
+  return <section className={scroll.running ? "hero hero--scroll" : "hero"} ref={hero} aria-labelledby="hero-title">
+    <div className="hero-plate" ref={plate}>
+      <div className="hero-inner frame">
+        <div className="hero-overline mono"><span><span className="red-dot"/> KOPER, SLOVENIJA</span><span>{en ? 'EST. 1988' : 'OD LETA 1988'}</span></div>
+        <h1 className="hero-title display" id="hero-title">CITYBURGER<sup>®</sup></h1>
+        <div className="hero-stage">
+          <div className="hero-copy">
+            <div className="hero-campaign display">{en ? <>HUNGER<br/> DOESN’T WAIT.</> : <>LAKOTA<br/> NE ČAKA.</>}</div>
+            <p>{en ? 'Burgers, pizza and lunch in Koper.' : 'Burgerji, pice in malice v Kopru.'}</p>
+            <div className="hero-buttons">
+              <ButtonLink href={paths.menu[Number(en)]}>{en ? 'Explore the menu' : 'Poglej jedilni list'}</ButtonLink>
+              <a className="hero-reserve" href={paths.reservation[Number(en)]}>{en ? 'Book a table' : 'Rezerviraj mizo'} <ArrowUpRight size={15}/></a>
+            </div>
           </div>
-          <FoodStudioLink en={en}/>
+          <HeroBurger en={en} scroll={scroll}/>
         </div>
-        <div className="hero-food">
-          <div className="hero-disc"/>
-          <img className="hero-burger" src="/media/burger.webp" srcSet="/media/burger-small.webp 580w, /media/burger.webp 1050w" sizes="(max-width: 650px) 85vw, 52vw" alt={en ? 'Editorial photograph of a double burger' : 'Kampanjska fotografija dvojnega burgerja'} fetchPriority="high"/>
-          <span className="hero-side mono">45°32′ N<br/>13°43′ E</span>
-        </div>
+        <div className="hero-baseline mono"><span>{en ? 'ANKARANSKA CESTA 7, KOPER' : 'ANKARANSKA CESTA 7, KOPER'}</span><a href="#ponudba" aria-label={en ? 'Scroll to the menu' : 'Pomakni se do ponudbe'}><ArrowDown size={17}/></a><span>{en ? 'DAILY 10:00–22:00' : 'VSAK DAN 10.00–22.00'}</span></div>
       </div>
-      <div className="hero-baseline mono"><span>{en ? 'ANKARANSKA CESTA 7, KOPER' : 'ANKARANSKA CESTA 7, KOPER'}</span><a href="#ponudba" aria-label={en ? 'Scroll to the menu' : 'Pomakni se do ponudbe'}><ArrowDown size={17}/></a><span>{en ? 'DAILY 10:00–22:00' : 'VSAK DAN 10.00–22.00'}</span></div>
+      <div className="service-band"><div className="frame"><span><MapPin size={16}/> Ankaranska cesta 7, Koper</span><span><Clock3 size={16}/> {en ? 'Open daily 10:00–22:00' : 'Vsak dan 10.00–22.00'}</span><a href={tel}><Phone size={15}/> {en ? 'Free delivery' : 'Brezplačna dostava'} · {phone}</a></div></div>
     </div>
+    <div className="hero-scroll-space" aria-hidden="true"/>
   </section>
 }
 
@@ -145,8 +129,6 @@ function Homepage({ data, en }) {
   }, [])
   return <div ref={content}>
     <Hero en={en}/>
-    <div className="service-band"><div className="frame"><span><MapPin size={16}/> Ankaranska cesta 7, Koper</span><span><Clock3 size={16}/> {en ? 'Open daily 10:00–22:00' : 'Vsak dan 10.00–22.00'}</span><a href={tel}><Phone size={15}/> {en ? 'Free delivery' : 'Brezplačna dostava'} · {phone}</a></div></div>
-    <FoodStudio en={en}/>
     <section className="signature" id="ponudba">
       <div className="frame signature-inner">
         <div className="section-lead" data-editorial-motion><div><p className="mono label"><span className="red-dot"/> {en ? 'THE CITYBURGER MENU' : 'JEDILNI LIST'}</p><h2 className="display">{en ? <>KOPER<br/>CLASSICS.</> : <>KOPRSKE<br/>KLASIKE.</>}</h2></div>
